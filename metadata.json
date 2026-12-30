@@ -1,0 +1,6 @@
+{
+  "name": "Saharanpur VI",
+  "description": "Open-world 3D Saharanpur action driving game featuring iconic city landmarks, high-poly vehicles, customizable photo-matched touch controls, and custom GLB character and car model loading with full animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
